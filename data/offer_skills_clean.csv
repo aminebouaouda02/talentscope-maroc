@@ -1,0 +1,990 @@
+offer_id,skill
+1512,Excel
+1508,Excel
+1506,MySQL
+1506,PostgreSQL
+1506,Git
+1506,API REST
+1506,Java
+1506,Spring
+1504,Data Analysis
+1504,Excel
+1502,Python
+1502,RAG
+1502,LLM
+1502,GenAI
+1473,Power BI
+1473,Excel
+1495,Excel
+1491,Excel
+1488,Excel
+1487,Excel
+1486,Excel
+1485,Excel
+1480,Excel
+1479,Excel
+1478,MySQL
+1478,PostgreSQL
+1478,Git
+1478,API REST
+1478,Java
+1478,Spring
+1477,Data Analysis
+1477,Excel
+1474,Excel
+231,Power BI
+666,Excel
+147,Data Analysis
+146,Data Analysis
+145,Data Analysis
+700,Excel
+699,Python
+694,Excel
+693,Excel
+691,Excel
+688,SQL
+685,SQL
+684,Python
+684,SQL
+681,Excel
+680,Excel
+677,Excel
+675,Excel
+670,Git
+670,API REST
+670,React
+670,Flutter
+182,Excel
+153,Excel
+152,Excel
+149,Data Analysis
+149,Excel
+112,Python
+110,SQL
+109,Excel
+2,Python
+2,SQL
+718,Excel
+714,Excel
+713,Python
+713,SQL
+713,Excel
+707,R
+282,R
+166,R
+165,Data Analysis
+749,Excel
+744,Excel
+739,R
+737,Excel
+736,Excel
+735,Python
+735,JavaScript
+734,Python
+734,Machine Learning
+734,NLP
+734,C++
+727,Excel
+123,R
+762,Data Analysis
+762,Excel
+761,Excel
+760,Excel
+757,Python
+757,GenAI
+755,LLM
+755,GenAI
+190,Data Analysis
+190,Excel
+189,Excel
+30,Machine Learning
+15,React
+4,LLM
+4,GenAI
+789,LLM
+789,GenAI
+788,Excel
+786,Excel
+782,GenAI
+774,Power BI
+769,Data Analysis
+769,Power BI
+769,Excel
+756,R
+240,Excel
+181,Python
+180,Power BI
+134,Data Analysis
+132,R
+131,Excel
+13,Python
+1348,Java
+1348,Spring
+822,Data Analysis
+818,Java
+818,Spring
+815,Excel
+813,GenAI
+813,Tableau
+772,Python
+245,Excel
+221,Excel
+215,Python
+204,Excel
+170,Excel
+169,Data Analysis
+169,Power BI
+169,Excel
+16,LLM
+16,GenAI
+10,CI/CD
+9,Python
+9,Computer Vision
+9,C++
+7,SQL
+7,PostgreSQL
+7,Docker
+7,Git
+7,API REST
+7,React
+7,Node.js
+7,JavaScript
+7,TypeScript
+6,SQL
+6,PostgreSQL
+6,Power BI
+5,Power BI
+854,Excel
+852,Excel
+849,Excel
+843,Data Analysis
+843,Excel
+839,GenAI
+839,Tableau
+838,R
+835,Excel
+833,Data Analysis
+829,Java
+829,Spring
+809,LLM
+258,Data Analysis
+258,Power BI
+235,Excel
+210,Data Analysis
+196,Python
+196,Docker
+196,Kubernetes
+173,Excel
+172,Excel
+23,Python
+23,GenAI
+22,Spark
+21,GenAI
+21,Tableau
+18,LLM
+18,GenAI
+879,Excel
+876,Python
+875,GenAI
+874,Excel
+864,Python
+864,Data Analysis
+864,GenAI
+864,Power BI
+864,Excel
+855,Python
+855,Docker
+855,Kubernetes
+831,Python
+831,Docker
+831,Kubernetes
+202,Linux
+25,Data Analysis
+906,Excel
+903,MySQL
+903,PHP
+901,Excel
+896,Python
+896,Linux
+895,Excel
+894,R
+890,Excel
+888,Python
+888,MySQL
+888,PostgreSQL
+888,JavaScript
+888,PHP
+888,Laravel
+883,Python
+883,JavaScript
+883,Java
+270,Excel
+239,NLP
+226,Python
+179,Data Analysis
+179,Excel
+178,Data Analysis
+178,Excel
+17,Python
+17,SQL
+17,Power BI
+17,Tableau
+948,Excel
+936,PHP
+935,Python
+935,Data Analysis
+932,Data Analysis
+932,Power BI
+932,Excel
+929,Data Analysis
+929,Power BI
+928,Excel
+926,Data Analysis
+926,Power BI
+926,Excel
+925,Excel
+923,Excel
+922,Excel
+917,Excel
+913,NLP
+262,R
+257,Power BI
+257,Excel
+256,Excel
+220,Excel
+217,Power BI
+217,Excel
+197,Data Analysis
+159,Data Analysis
+159,Power BI
+159,Excel
+19,Python
+19,SQL
+19,NoSQL
+19,Machine Learning
+19,Data Analysis
+19,NLP
+19,PyTorch
+19,TensorFlow
+19,scikit-learn
+19,pandas
+19,Git
+19,JavaScript
+19,TypeScript
+19,Java
+19,C#
+959,Power BI
+959,Excel
+954,Data Analysis
+951,Excel
+269,Python
+269,FastAPI
+269,Django
+269,JavaScript
+269,TypeScript
+206,Data Analysis
+31,Python
+1,Java
+1,PHP
+974,Excel
+972,Excel
+970,Python
+970,React
+970,Node.js
+968,C++
+966,Excel
+24,Python
+24,MySQL
+24,PostgreSQL
+24,Git
+24,Linux
+24,API REST
+998,Excel
+996,Excel
+992,Excel
+990,Python
+990,React
+990,Node.js
+985,Python
+985,SQL
+985,GenAI
+985,React
+985,Node.js
+985,JavaScript
+985,PHP
+982,C++
+980,Excel
+978,Excel
+292,Spark
+1020,Data Analysis
+1020,LLM
+1020,GenAI
+1019,Excel
+1017,Python
+1017,SQL
+1017,Machine Learning
+1017,Kafka
+1017,Git
+1017,Linux
+1002,Excel
+1001,Data Analysis
+1000,Excel
+243,SQL
+243,Angular
+243,Java
+243,.NET
+28,SQL
+28,C#
+1043,Excel
+1041,Python
+1041,PostgreSQL
+1041,Git
+1041,FastAPI
+1041,Flask
+1041,React
+1041,Java
+1041,Spring
+1030,GenAI
+1027,Excel
+1026,Node.js
+1026,Java
+280,Python
+268,Excel
+253,Data Analysis
+253,Excel
+252,Node.js
+252,Java
+41,Python
+41,Machine Learning
+41,Kafka
+29,Python
+29,PostgreSQL
+29,RAG
+27,Python
+27,React
+1078,Excel
+1077,Excel
+1071,Python
+1071,SQL
+1071,GenAI
+1070,Python
+1070,SQL
+1070,GenAI
+1070,Power BI
+1069,API REST
+1069,React
+1069,Java
+1069,Spring
+1061,Python
+1061,SQL
+1061,Linux
+1051,Node.js
+1051,Java
+1047,Excel
+1044,Python
+1044,PostgreSQL
+1044,CI/CD
+1044,Git
+1044,FastAPI
+1044,Flask
+1044,React
+1044,Java
+1044,Spring
+592,Data Analysis
+314,Excel
+313,Excel
+1100,Excel
+1097,IoT
+1091,Data Analysis
+1088,React
+1086,Excel
+1076,Excel
+318,Power BI
+318,Excel
+38,API REST
+38,React
+38,Java
+38,Spring
+1110,LLM
+1106,SQL
+1106,Power BI
+1106,Excel
+1105,Data Engineering
+1104,IoT
+311,Python
+311,C#
+290,Python
+1130,LLM
+1123,Python
+1123,Data Engineering
+1123,Kubernetes
+1123,C++
+1118,Excel
+320,LLM
+40,Python
+40,Data Engineering
+40,Kubernetes
+40,C++
+33,Python
+33,C#
+1152,Excel
+1151,Excel
+1132,Python
+1119,Excel
+593,Excel
+334,Spark
+276,Python
+276,RAG
+276,LLM
+276,GenAI
+276,NLP
+276,Kubernetes
+276,API REST
+44,RAG
+1172,Excel
+1170,Excel
+1167,SQL
+1167,NoSQL
+1167,Git
+1167,Django
+1167,API REST
+1167,React
+1167,Angular
+1164,Python
+1164,SQL
+1164,RAG
+1164,LLM
+1164,GenAI
+1164,NLP
+1164,Kubernetes
+1164,API REST
+1162,Python
+1162,Data Analysis
+1160,Machine Learning
+1160,LLM
+1159,Excel
+1128,Excel
+598,JavaScript
+598,Java
+361,React
+310,Python
+310,C#
+309,Python
+309,FastAPI
+309,Django
+309,Vue.js
+309,JavaScript
+309,TypeScript
+300,SQL
+300,PHP
+35,API REST
+1196,PostgreSQL
+1196,CI/CD
+1196,Vue.js
+1196,.NET
+1196,IoT
+1191,Excel
+1190,Excel
+1189,Python
+1189,C#
+1179,Excel
+1168,React
+43,GenAI
+43,CI/CD
+42,PostgreSQL
+42,CI/CD
+42,Vue.js
+42,.NET
+42,IoT
+1226,Excel
+1224,Excel
+1222,Excel
+1218,R
+1212,Excel
+1211,Python
+1211,GenAI
+1211,CI/CD
+1211,Java
+1210,R
+1210,Data Analysis
+1209,Data Analysis
+342,R
+45,Python
+45,JavaScript
+45,.NET
+1249,Python
+1249,Data Analysis
+1247,Python
+1247,R
+1247,JavaScript
+1247,.NET
+1244,Python
+1244,Data Analysis
+1239,Python
+1239,C#
+1231,Python
+1228,R
+1271,Python
+1271,Java
+1271,C++
+1252,Excel
+1250,Java
+1250,C++
+601,Power BI
+601,Excel
+600,Power BI
+600,Excel
+604,Power BI
+604,Excel
+603,Excel
+602,Power BI
+602,Excel
+1290,API REST
+1290,Flutter
+1289,Excel
+1318,MySQL
+1318,JavaScript
+1318,PHP
+1317,React
+1314,Linux
+1314,JavaScript
+1314,PHP
+1314,Laravel
+1312,Python
+1307,Docker
+1307,CI/CD
+1307,API REST
+1306,Git
+1306,API REST
+1306,Flutter
+1305,Python
+1305,R
+1305,Hadoop
+1303,Excel
+1302,Excel
+369,Python
+47,Linux
+47,JavaScript
+47,PHP
+47,Laravel
+1337,Data Analysis
+1336,Excel
+1334,SQL
+1334,Power BI
+1334,Excel
+1331,PostgreSQL
+1331,CI/CD
+1331,Vue.js
+1331,.NET
+1331,IoT
+1329,MySQL
+1329,JavaScript
+1329,PHP
+1328,Python
+1325,Excel
+1322,Excel
+1320,Linux
+1320,IoT
+353,Excel
+343,Python
+343,GenAI
+46,React
+46,Node.js
+46,JavaScript
+46,PHP
+46,Laravel
+381,React
+376,IoT
+374,React
+372,React
+359,R
+355,Data Analysis
+368,Excel
+389,React
+55,Data Analysis
+49,Python
+49,RAG
+49,GenAI
+49,React
+49,TypeScript
+49,Java
+49,Spring
+48,Data Analysis
+51,Python
+51,SQL
+51,Linux
+50,SQL
+50,C#
+398,Python
+398,Data Analysis
+53,Python
+53,Git
+53,C++
+408,Excel
+413,Excel
+401,Excel
+399,Excel
+57,Power BI
+59,Python
+59,Machine Learning
+59,Kubernetes
+58,Power BI
+56,SQL
+56,.NET
+624,Python
+624,R
+624,SQL
+624,Data Analysis
+624,Power BI
+624,Excel
+623,Data Analysis
+623,Excel
+417,Python
+417,SQL
+417,Data Analysis
+417,Power BI
+417,Excel
+417,Linux
+415,GenAI
+66,React
+63,Excel
+62,SQL
+62,C#
+426,Data Analysis
+414,Excel
+427,Python
+427,Power BI
+61,Python
+61,MongoDB
+61,CI/CD
+61,Git
+64,Python
+64,RAG
+64,LLM
+424,C++
+69,Spark
+445,Excel
+437,Excel
+447,Excel
+67,Excel
+68,RAG
+68,LLM
+68,Excel
+68,Docker
+1360,React
+466,React
+465,Excel
+72,Git
+72,React
+72,JavaScript
+72,PHP
+71,Data Engineering
+71,Spark
+532,Excel
+82,Machine Learning
+82,Kafka
+533,Excel
+590,Python
+590,SQL
+590,NoSQL
+590,Docker
+590,Kubernetes
+590,Git
+590,Linux
+590,API REST
+590,JavaScript
+590,TypeScript
+590,Java
+590,C#
+92,Linux
+90,SQL
+613,SQL
+613,Power BI
+613,Excel
+91,Python
+91,RAG
+91,LLM
+606,React
+618,React
+620,React
+619,Excel
+95,React
+608,Excel
+97,React
+94,Python
+94,C++
+96,API REST
+98,Spark
+99,SQL
+99,Power BI
+99,Excel
+100,Python
+100,Machine Learning
+100,Deep Learning
+100,Computer Vision
+100,OpenCV
+633,Excel
+101,Excel
+636,Excel
+1471,React
+1470,React
+1469,React
+1468,React
+1467,React
+1466,React
+1465,React
+1464,React
+1463,React
+1462,React
+1461,React
+1460,React
+1459,React
+1458,React
+1457,React
+1456,React
+1455,React
+1454,React
+1453,React
+1452,React
+1451,React
+1450,React
+1449,React
+1448,React
+1447,React
+1446,React
+1445,React
+1444,React
+1443,React
+1442,React
+1441,React
+1440,React
+1439,React
+1438,React
+1437,React
+1436,React
+1435,React
+1434,React
+1433,React
+1432,React
+1431,React
+1430,React
+1429,React
+1428,React
+1427,React
+1426,React
+1425,React
+1424,React
+1423,React
+1422,React
+1421,React
+1420,React
+1419,React
+1418,React
+1417,React
+1416,React
+1415,React
+1414,React
+1413,React
+1412,React
+1411,React
+1410,React
+1409,React
+1408,React
+1407,React
+1406,React
+1405,React
+1404,React
+1403,React
+1402,React
+1401,React
+1400,React
+1399,React
+1398,React
+1397,React
+1396,React
+1395,React
+1394,React
+1393,React
+1392,React
+1391,React
+1390,React
+1389,React
+1388,React
+1387,React
+1386,React
+1385,React
+1384,React
+1383,React
+1382,React
+1381,React
+1380,React
+1379,React
+1378,React
+1377,React
+1376,React
+1375,React
+1374,React
+1373,React
+1372,React
+1371,React
+1370,React
+1369,React
+1368,React
+1367,React
+1366,React
+1365,React
+1364,React
+1363,React
+1362,React
+1361,React
+1359,React
+1358,React
+1357,React
+1356,React
+1355,React
+1354,React
+1353,React
+1352,React
+1351,React
+625,React
+591,React
+589,React
+588,React
+587,React
+586,React
+585,React
+584,React
+583,React
+582,React
+581,React
+580,React
+579,React
+578,React
+577,React
+576,React
+575,React
+574,React
+573,React
+572,React
+571,React
+570,React
+569,React
+568,React
+567,React
+566,React
+564,React
+563,React
+562,React
+561,React
+560,React
+559,React
+558,React
+557,React
+556,React
+555,React
+554,React
+553,React
+552,React
+551,React
+550,React
+549,React
+548,React
+547,React
+546,React
+545,React
+544,React
+543,React
+542,React
+541,React
+540,React
+539,React
+538,React
+537,React
+536,React
+535,React
+534,React
+529,React
+528,React
+527,React
+526,React
+525,React
+524,React
+523,React
+521,React
+520,React
+519,React
+518,React
+517,React
+516,React
+515,React
+513,React
+512,React
+511,React
+510,React
+509,React
+508,React
+507,React
+506,React
+505,React
+504,React
+503,React
+502,React
+501,React
+500,React
+499,React
+498,React
+497,React
+496,React
+495,React
+494,React
+493,React
+492,React
+491,React
+490,React
+489,React
+488,React
+487,React
+486,React
+485,React
+484,React
+483,React
+482,React
+481,React
+480,React
+479,React
+478,React
+477,React
+476,React
+475,React
+474,React
+473,React
+472,React
+471,React
+470,React
+469,React
+468,React
+459,React
+458,React
+455,React
+454,React
+453,React
+451,React
+450,React
+448,React
+89,React
+88,React
+87,React
+86,React
+85,React
+84,React
+83,LLM
+83,React
+80,React
+79,React
+78,React
+77,React
+76,React
+75,React
+74,React
+74,Angular
+73,Power BI

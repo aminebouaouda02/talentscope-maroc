@@ -1,0 +1,38 @@
+table _Mesures
+	isHidden
+
+	measure 'Nb Offres' =
+			COUNTROWS(Offres)
+		formatString: 0
+
+	measure 'Nb Entreprises' =
+			DISTINCTCOUNT(Offres[company])
+		formatString: 0
+
+	measure 'Nb Villes' =
+			DISTINCTCOUNT(Offres[city])
+		formatString: 0
+
+	measure 'Nb Competences Distinctes' =
+			DISTINCTCOUNT(Offres_Competences[skill])
+		formatString: 0
+
+	measure 'Part Casablanca' =
+			DIVIDE(CALCULATE([Nb Offres], Offres[city] = "Casablanca"), [Nb Offres])
+		formatString: 0.0%
+
+	measure 'Offres Data et IA' =
+			CALCULATE([Nb Offres], Offres[sector] = "Data Science et Intelligence Artificielle")
+		formatString: 0
+
+	measure 'Duree Moyenne (mois)' =
+			AVERAGE(Offres[duration_months])
+		formatString: 0.0
+
+	measure 'Offres Mois Precedent' =
+			CALCULATE([Nb Offres], DATEADD(Calendrier[Date], -1, MONTH))
+		formatString: 0
+
+	measure 'Evolution vs Mois Prec (%)' =
+			DIVIDE([Nb Offres] - [Offres Mois Precedent], [Offres Mois Precedent])
+		formatString: 0.0%

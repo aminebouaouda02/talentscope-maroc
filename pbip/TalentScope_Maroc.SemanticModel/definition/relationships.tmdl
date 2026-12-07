@@ -1,0 +1,7 @@
+relationship rel_offres_competences
+	fromColumn: Offres_Competences.offer_id
+	toColumn: Offres.offer_id
+
+relationship rel_calendrier_offres
+	fromColumn: Offres.published_date
+	toColumn: Calendrier.Date

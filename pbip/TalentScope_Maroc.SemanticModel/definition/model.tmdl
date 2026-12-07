@@ -1,0 +1,13 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+
+	ref table Offres
+	ref table Offres_Competences
+	ref table Calendrier
+	ref table _Mesures
+	ref relationship rel_offres_competences
+	ref relationship rel_calendrier_offres
+
+	annotation PBI_QueryOrder = ["Offres","Offres_Competences"]

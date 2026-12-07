@@ -1,0 +1,31 @@
+table Calendrier
+	column Date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Annee
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Annee
+
+	column Mois
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Mois
+
+	column NomMois
+		dataType: string
+		summarizeBy: none
+		sourceColumn: NomMois
+
+	partition Calendrier = calculated
+		mode: import
+		source =
+			CALENDAR(DATE(2026,4,1), DATE(2026,12,31))
+
+	column Annee
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Annee
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
